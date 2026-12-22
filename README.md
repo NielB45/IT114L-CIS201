@@ -1,6 +1,6 @@
 # IT114L-CIS201
 
-Hello, I'm Joez Rainiel M. Borlagdan!
+Hello, I'm Joez Rainiel M. Borlagdan
 
 About Me
 
